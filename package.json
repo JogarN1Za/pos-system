@@ -1,0 +1,25 @@
+{
+  "name": "pos-system",
+  "version": "1.0.0",
+  "description": "A Point of Sale (POS) system with inventory and sales reporting – built in public.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JogarN1Za/pos-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JogarN1Za/pos-system/issues"
+  },
+  "homepage": "https://github.com/JogarN1Za/pos-system#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
